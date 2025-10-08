@@ -1,0 +1,45 @@
+{
+  "name": "fastjsmcp-kiro-spec",
+  "version": "1.0.0",
+  "description": "Kiro spec kit project specification tool based on fastjsmcp.An example project to show how to use fastjsmcp to build a mcp server.",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "tsx src/index.ts",
+    "dev": "fastjsmcp src/index.ts",
+    "watch": "nodemon --exec tsx src/index.ts",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "lint": "eslint src/**/*.ts",
+    "lint:fix": "eslint src/**/*.ts --fix",
+    "format": "prettier --write src/**/*.ts"
+  },
+  "keywords": [
+    "typescript",
+    "nodejs",
+    "template",
+    "fastjsmcp",
+    "kiro-spec"
+  ],
+  "author": "zaizaizhao",
+  "license": "MIT",
+  "dependencies": {
+    "fastjsmcp": "1.0.7"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.0.0",
+    "@types/node": "^20.0.0",
+    "@types/triple-beam": "^1.3.5",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "eslint": "^8.0.0",
+    "eslint-config-prettier": "^9.0.0",
+    "jest": "^29.0.0",
+    "nodemon": "^3.0.0",
+    "prettier": "^3.0.0",
+    "ts-jest": "^29.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
